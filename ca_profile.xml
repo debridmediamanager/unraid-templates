@@ -1,0 +1,8 @@
+<?xml version="1.0"?>
+<CommunityApplications>
+  <Profile>Unraid templates from Debrid Media Manager. zurg serves a Real-Debrid library as a WebDAV folder for Plex, Jellyfin, Emby and Infuse. Use this repository for the Unraid templates; use the projects' own repositories for releases, issues and documentation.</Profile>
+  <Icon>https://raw.githubusercontent.com/debridmediamanager/unraid-templates/main/zurg.png</Icon>
+  <WebPage>https://github.com/debridmediamanager/unraid-templates</WebPage>
+  <Forum>https://github.com/debridmediamanager/zurg-public/issues</Forum>
+  <Discord>https://discord.com/invite/7u4YjMThXP</Discord>
+</CommunityApplications>
