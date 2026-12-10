@@ -12,8 +12,7 @@
   <Category>MediaServer:Video Tools:Utilities</Category>
   <TemplateURL>https://raw.githubusercontent.com/debridmediamanager/unraid-templates/main/templates/rex-addons.xml</TemplateURL>
   <Icon>https://raw.githubusercontent.com/debridmediamanager/unraid-templates/main/rex.png</Icon>
-  <ExtraParams>--user 0:0</ExtraParams>
   <Requires>The rex container, installed first on host networking.</Requires>
-  <Description>rex-addons feeds rex from addons; the Internet Archive films appear in rex about 10 minutes after the first start. It keeps its addons and settings in the appdata folder (it runs as root here so the new appdata folder is writable). Its settings page at http://127.0.0.1:32410/ answers this server only: from another computer, open it through an SSH tunnel (ssh -L 32410:127.0.0.1:32410 root@[IP], then http://127.0.0.1:32410/ there). Docs: https://github.com/debridmediamanager/rex-addons</Description>
+  <Description>rex-addons feeds rex from addons; the Internet Archive films appear in rex about 10 minutes after the first start. It keeps its addons and settings in the appdata folder. Its settings page at http://127.0.0.1:32410/ answers this server only: from another computer, open it through an SSH tunnel (ssh -L 32410:127.0.0.1:32410 root@[IP], then http://127.0.0.1:32410/ there). Docs: https://github.com/debridmediamanager/rex-addons</Description>
   <Config Name="Appdata" Target="/data" Default="/mnt/user/appdata/rex-addons" Mode="rw" Description="rex-addons' addons, settings and caches." Type="Path" Display="always" Required="true" Mask="false">/mnt/user/appdata/rex-addons</Config>
 </Container>
