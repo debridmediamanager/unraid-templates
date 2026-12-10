@@ -1,0 +1,19 @@
+<?xml version="1.0"?>
+<Container version="2">
+  <Name>rex</Name>
+  <Repository>ghcr.io/debridmediamanager/rex:latest</Repository>
+  <Registry>https://github.com/debridmediamanager/rex/pkgs/container/rex</Registry>
+  <Network>host</Network>
+  <Shell>sh</Shell>
+  <Privileged>false</Privileged>
+  <Support>https://github.com/debridmediamanager/rex/issues</Support>
+  <Project>https://rex.debridmediamanager.com/</Project>
+  <Overview>rex is a media server that owns no files. It shows movies and shows to the Plex apps as a normal server, and when you press play it streams the file straight from where it lives: a debrid service, a Usenet provider or any web server. Nothing is downloaded first and nothing is scanned. Posters, summaries, watch state, Continue Watching and Fix Match work as on Plex. Install rex-addons beside it for public domain films from the Internet Archive with no setup. rex is source-available and free for noncommercial use. It is not made by Plex.</Overview>
+  <Category>MediaServer:Video</Category>
+  <WebUI>http://[IP]:32400/web</WebUI>
+  <TemplateURL>https://raw.githubusercontent.com/debridmediamanager/unraid-templates/main/templates/rex.xml</TemplateURL>
+  <Icon>https://raw.githubusercontent.com/debridmediamanager/unraid-templates/main/rex.png</Icon>
+  <Requires>rex uses port 32400 on host networking, so it cannot run beside a Plex Media Server container. It needs a source: rex-addons (Internet Archive films with no setup) or any app that speaks rex's feed. After installing, claim rex with a Plex account, as the WebUI page explains.</Requires>
+  <Description>rex shows movies and shows to the Plex apps as a normal server and streams each file from its source when played. It keeps its catalog and claim in the appdata folder. After installing, claim rex so it appears in your Plex apps. Claiming is at your own risk: rex is not made by Plex, so use a fresh free Plex account made for rex and share the server with your own account. 1. Signed in as that account, copy the claim-... token from https://www.plex.tv/claim (valid for about five minutes). 2. From a computer on your network, run: curl -X POST "http://[IP]:32400/myplex/claim?token=claim-xxxx" 3. In app.plex.tv, as that account, share the server with your own account under Settings, Manage Library Access. Setup and FAQ: https://notes.debridmediamanager.com/rex/</Description>
+  <Config Name="Appdata" Target="/config" Default="/mnt/user/appdata/rex" Mode="rw" Description="rex's catalog (rex.db) and its claim." Type="Path" Display="always" Required="true" Mask="false">/mnt/user/appdata/rex</Config>
+</Container>

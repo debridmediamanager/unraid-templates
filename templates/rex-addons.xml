@@ -1,0 +1,19 @@
+<?xml version="1.0"?>
+<Container version="2">
+  <Name>rex-addons</Name>
+  <Repository>ghcr.io/debridmediamanager/rex-addons:latest</Repository>
+  <Registry>https://github.com/debridmediamanager/rex-addons/pkgs/container/rex-addons</Registry>
+  <Network>host</Network>
+  <Shell>sh</Shell>
+  <Privileged>false</Privileged>
+  <Support>https://github.com/debridmediamanager/rex-addons/issues</Support>
+  <Project>https://rex.debridmediamanager.com/</Project>
+  <Overview>rex-addons feeds rex from addons. The bundled Internet Archive addon brings public domain films with no setup; other addons can be added from repositories. It talks to rex on this server at 127.0.0.1:32400. Its settings page and API listen on 127.0.0.1:32410, so they answer this server only. rex-addons is MIT licensed.</Overview>
+  <Category>MediaServer:Video Tools:Utilities</Category>
+  <TemplateURL>https://raw.githubusercontent.com/debridmediamanager/unraid-templates/main/templates/rex-addons.xml</TemplateURL>
+  <Icon>https://raw.githubusercontent.com/debridmediamanager/unraid-templates/main/rex.png</Icon>
+  <ExtraParams>--user 0:0</ExtraParams>
+  <Requires>The rex container, installed first on host networking.</Requires>
+  <Description>rex-addons feeds rex from addons; the Internet Archive films appear in rex about 10 minutes after the first start. It keeps its addons and settings in the appdata folder (it runs as root here so the new appdata folder is writable). Its settings page at http://127.0.0.1:32410/ answers this server only: from another computer, open it through an SSH tunnel (ssh -L 32410:127.0.0.1:32410 root@[IP], then http://127.0.0.1:32410/ there). Docs: https://github.com/debridmediamanager/rex-addons</Description>
+  <Config Name="Appdata" Target="/data" Default="/mnt/user/appdata/rex-addons" Mode="rw" Description="rex-addons' addons, settings and caches." Type="Path" Display="always" Required="true" Mask="false">/mnt/user/appdata/rex-addons</Config>
+</Container>
